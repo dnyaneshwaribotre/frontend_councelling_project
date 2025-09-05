@@ -1,0 +1,82 @@
+
+.hero {
+
+  height: 85vh;
+  background-image: url("img2.jpeg") ;
+  background-repeat: no-repeat; 
+  background-size: cover;            
+   color: black;
+  padding-left: 60px;
+}
+
+.hero .play-btn {
+  position: absolute;
+  right: 60px;
+  bottom: 60px;
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hero .play-btn:hover {
+  transform: scale(1.1);
+}
+.info-section {
+  background-color: #4a7c59; 
+}
+
+.info-box {
+  background: transparent;
+  color: #fff;
+}
+
+.info-box .icon {
+  font-size: 40px;
+}
+.services {
+  background-color: #f8f9fa;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.service-card .icon {
+  font-size: 45px;
+  color: #198754; 
+}
+
+.second-section {
+  background: #f9f9f9; 
+}
+
+.second-section img {
+  border-radius: 12px;
+}
+
+.second-section h2 {
+  line-height: 1.4;
+}
+
+.second-section button {
+  border-radius: 30px;
+  font-weight: 500;
+  padding: 10px 20px;
+}
+

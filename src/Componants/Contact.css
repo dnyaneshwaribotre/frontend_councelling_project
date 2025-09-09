@@ -1,0 +1,85 @@
+.first-section .image-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+.first-section .image-container img {
+  width: 100%;
+  height: 400px;  
+  object-fit: cover; 
+}
+
+.first-section .overlay-text {
+  position: absolute;
+  top: 50%;        
+  left: 50%;       
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;    
+}
+
+.first-section .overlay-text h5 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.first-section .overlay-text h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.third-info {
+  height: 500px;
+  background-color: rgba(128, 128, 128, 0.61);
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+}
+
+.third-inform {
+  border-radius: 12px;
+}
+
+.third-section .form-control {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.third-section button {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.third-section button:hover {
+  background-color: #198754;
+  color: #fff;
+}
+.third-info {
+  height: 500px;
+  background-color: rgba(128, 128, 128, 0.61);
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+}
+
+.third-inform {
+  border-radius: 12px;
+}
+
+.third-section .form-control {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.third-section button {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.third-section button:hover {
+  background-color: #198754;
+  color: #fff;
+}
+

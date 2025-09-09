@@ -1,5 +1,6 @@
 import React from 'react'
 import './Navbar.css'
+import { NavLink } from 'react-router-dom'
 
 const Navbar = () => {
   return (
@@ -37,16 +38,16 @@ const Navbar = () => {
         >
           <ul className="navbar-nav fw-bold">
             <li className="nav-item">
-              <a className="nav-link active text-success" href="#">
+              <a className="nav-link active text-success" href="/">
                 Home
               </a>
             </li>
-            <li className="nav-item"><a className="nav-link" href="#">About</a></li>
-            <li className="nav-item"><a className="nav-link" href="#">Counselor</a></li>
-            <li className="nav-item"><a className="nav-link" href="#">Services</a></li>
-            <li className="nav-item"><a className="nav-link" href="#">Pricing</a></li>
-            <li className="nav-item"><a className="nav-link" href="#">Blog</a></li>
-            <li className="nav-item"><a className="nav-link" href="#">Contact</a></li>
+            <li className="nav-item"><NavLink className="nav-link" to="/about">About</NavLink></li>
+            <li className="nav-item"><NavLink className="nav-link" to="/counselor">Counselor</NavLink></li>
+            <li className="nav-item"><NavLink className="nav-link" to='/service'>Services</NavLink></li>
+            <li className="nav-item"><NavLink className="nav-link" to='/pricing'>Pricing</NavLink></li>
+            <li className="nav-item"><NavLink className="nav-link" to='/blog'>Blog</NavLink></li>
+            <li className="nav-item"><NavLink className="nav-link" to='/contact'>Contact</NavLink></li>
           </ul>
         </div>
       </nav>

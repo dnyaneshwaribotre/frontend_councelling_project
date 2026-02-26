@@ -30,9 +30,11 @@
   transform: scale(1.1);
 }
 .info-section {
-  background-color: #4a7c59e8; 
-  width: 1000px;
-  height: 250px;
+  background-color: #4a7c59e8;
+  width: 100%;              /* ✅ full width */
+  min-height: 250px;        /* ✅ flexible height */
+  display: flex;
+  align-items: center;
 }
 
 .info-box {
@@ -43,9 +45,12 @@
 .info-box .icon {
   font-size: 40px;
 }
-.service-card .icon {
-  font-size: 45px;
-  color: #198754; 
+
+/* OPTIONAL: small screens fine-tuning */
+@media (max-width: 768px) {
+  .info-section {
+    padding: 1rem 0;
+  }
 }
 
 .second-section {

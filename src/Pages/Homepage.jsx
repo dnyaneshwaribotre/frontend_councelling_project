@@ -38,41 +38,45 @@ const Homepage = () => {
       </section>
 
       <section className="info-section py-4 text-white">
-        <div className="container">
-          <div className="row text-center">
-            <div className="col-md-4 mb-3">
-              <div className="info-box p-4">
-                <div className="icon mb-3 fs-1">📋</div>
-                <h5 className="fw-bold">100% Confidential</h5>
-                <p>
-                  A small river named Duden flows by their place and supplies it with
-                  the necessary regelialia.
-                </p>
-              </div>
-            </div>
-            <div className="col-md-4 mb-3">
-              <div className="info-box p-4">
-                <div className="icon mb-3 fs-1">👥</div>
-                <h5 className="fw-bold">Qualified Team</h5>
-                <p>
-                  A small river named Duden flows by their place and supplies it with
-                  the necessary regelialia.
-                </p>
-              </div>
-            </div>
-            <div className="col-md-4 mb-3">
-              <div className="info-box p-4">
-                <div className="icon mb-3 fs-1">☂️</div>
-                <h5 className="fw-bold">Individual Approach</h5>
-                <p>
-                  A small river named Duden flows by their place and supplies it with
-                  the necessary regelialia.
-                </p>
-              </div>
-            </div>
-          </div>
+  <div className="container">
+    <div className="row text-center">
+
+      <div className="col-12 col-md-4 mb-3">
+        <div className="info-box p-4">
+          <div className="icon mb-3 fs-1">📋</div>
+          <h5 className="fw-bold">100% Confidential</h5>
+          <p>
+            A small river named Duden flows by their place and supplies it with
+            the necessary regelialia.
+          </p>
         </div>
-      </section>
+      </div>
+
+      <div className="col-12 col-md-4 mb-3">
+        <div className="info-box p-4">
+          <div className="icon mb-3 fs-1">👥</div>
+          <h5 className="fw-bold">Qualified Team</h5>
+          <p>
+            A small river named Duden flows by their place and supplies it with
+            the necessary regelialia.
+          </p>
+        </div>
+      </div>
+
+      <div className="col-12 col-md-4 mb-3">
+        <div className="info-box p-4">
+          <div className="icon mb-3 fs-1">☂️</div>
+          <h5 className="fw-bold">Individual Approach</h5>
+          <p>
+            A small river named Duden flows by their place and supplies it with
+            the necessary regelialia.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
       <section className="services py-5">
         <div className="container text-center">

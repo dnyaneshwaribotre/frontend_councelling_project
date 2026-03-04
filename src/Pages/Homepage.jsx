@@ -256,14 +256,6 @@ const Homepage = () => {
   </div>
 </section>
 
-
-
-
-
-
-
-
-
     </>
   )
 }
